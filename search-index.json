@@ -2457,6 +2457,11 @@
       "description": ""
     },
     {
+      "url": "/gamblers-fallacy",
+      "title": "도박사의 오류 — 같은 결과가 반복되면 정말 반대 결과가 나올 차례일까",
+      "description": "도박사의 오류를 독립 시행·작은 수의 법칙·연속 사건의 확률과 연결해 설명하고 실제로 상태가 변하는 상황과 구별합니다."
+    },
+    {
       "url": "/gaze-and-power",
       "title": "시선 뜻 — 누가 누구를 어떤 기준으로 바라보는가 | Re:Think",
       "description": ""
@@ -6160,6 +6165,11 @@
       "url": "/ominous-sign",
       "title": "불길한 징조 — 사건 전의 표지는 왜 미래를 예고한 것으로 기억될까 | Re:Sign",
       "description": ""
+    },
+    {
+      "url": "/omission-bias",
+      "title": "누락 편향 — 아무것도 하지 않은 선택은 정말 덜 잘못된 것일까",
+      "description": "누락 편향을 행동과 비행동의 비대칭적 평가로 설명하고 결과와 책임을 공정하게 검토하는 방법을 원전 연구와 생활 사례로 살펴봅니다."
     },
     {
       "url": "/omitted-elements-in-context",
